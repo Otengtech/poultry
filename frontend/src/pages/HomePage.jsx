@@ -8,6 +8,7 @@ import Supply from "../components/homecomponents/Supply";
 import Location from "../components/homecomponents/Location";
 import LatestPoultry from "../components/LatestPoultry";
 import HowWeOperate from "../components/homecomponents/HowWeOperate";
+import FestivalComponent from "../components/homecomponents/FestivalComponent";
 import { Helmet } from "react-helmet-async";
 
 const Home = () => {
@@ -90,6 +91,7 @@ const Home = () => {
       <div>
         <HeroSection />
         <Location />
+        <FestivalComponent />
         <LatestPoultry />
         <WhyChooseUsSection />
         <Supply />
