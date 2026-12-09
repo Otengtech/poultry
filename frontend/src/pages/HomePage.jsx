@@ -91,7 +91,7 @@ const Home = () => {
       <div>
         <HeroSection />
         <Location />
-        <FestivalComponent />
+        {/* <FestivalComponent /> */}
         <LatestPoultry />
         <WhyChooseUsSection />
         <Supply />
